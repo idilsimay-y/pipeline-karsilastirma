@@ -1,0 +1,13 @@
+# Python geçici dosyaları
+__pycache__/
+*.py[cod]
+
+# Veri seti ve üretilen görüntü klasörleri
+veri_seti/
+pipeline_1_cikti/
+pipeline_2_cikti/
+
+# İşletim sistemi ve editör dosyaları
+.vscode/
+.DS_Store
+Thumbs.db
